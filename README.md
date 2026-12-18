@@ -4,4 +4,4 @@ Default issue forms and pull request template for every repository in Garage-Dre
 
 ## Who reviews and merges
 
-Any holder other than the author reviews a pull request here; the Software engineering lead accepts and merges it, because it changes the way of working of every repository (meeting 0023).
+Only the Founder merges, as in every repository. How work moves: [How we work](https://app.notion.com/p/409e3e7ac73181618cb5d37156a05e8f).
